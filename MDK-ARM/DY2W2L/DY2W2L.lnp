@@ -27,6 +27,8 @@
 "dy2w2l\arm_cos_f32.o"
 "dy2w2l\arm_sin_f32.o"
 "dy2w2l\arm_common_tables.o"
+"dy2w2l\uart_printf.o"
+"dy2w2l\uart4_vofa+.o"
 --strict --scatter "DY2W2L\DY2W2L.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
