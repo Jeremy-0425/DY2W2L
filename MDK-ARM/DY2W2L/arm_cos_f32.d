@@ -1,0 +1,15 @@
+dy2w2l\arm_cos_f32.o: ..\Drivers\CMSIS\DSP\Source\FastMathFunctions\arm_cos_f32.c
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/DSP/Include/dsp/fast_math_functions.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/DSP/Include/arm_math_types.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+dy2w2l\arm_cos_f32.o: D:\Tools\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+dy2w2l\arm_cos_f32.o: D:\Tools\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+dy2w2l\arm_cos_f32.o: D:\Tools\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+dy2w2l\arm_cos_f32.o: D:\Tools\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+dy2w2l\arm_cos_f32.o: D:\Tools\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/DSP/Include/arm_math_memory.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/DSP/Include/dsp/none.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/DSP/Include/dsp/utils.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/DSP/Include/dsp/basic_math_functions.h
+dy2w2l\arm_cos_f32.o: ../Drivers/CMSIS/DSP/Include/arm_common_tables.h
